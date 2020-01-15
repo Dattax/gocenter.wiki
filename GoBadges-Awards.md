@@ -1,4 +1,4 @@
-# Welcome to the list of GoBadge Awards!
+# Welcome to the list of GoBadges! These were awarded by the JFrog GoCenter Team for Achievement!
 
 ## December Awards:
 
