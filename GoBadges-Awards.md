@@ -1,4 +1,6 @@
-# Welcome to the list of GoBadges! These were awarded by the JFrog GoCenter Team for Achievement!
+# Welcome to the list of GoBadges! 
+
+## These were awarded by the JFrog GoCenter Team for Achievement in creating top Go Modules!
 
 ## December Awards:
 
